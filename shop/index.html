@@ -22,6 +22,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f7f3ee,#160a0d);--paper:light-dark(#efe8df,#21100f);--ink:light-dark(#2a0b12,#f3e9e2);--muted:light-dark(#6d5458,#c4b0a8);--wine:light-dark(#4A0E1C,#E6CF9A);--gold:light-dark(#9c7a43,#B8975A);--line:light-dark(#d9cdbf,#3a2522)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;margin:0}
 a{color:inherit}
 img{display:block;width:100%;height:100%;object-fit:cover}
@@ -33,12 +34,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px}
 nav ul a{text-decoration:none;color:var(--muted)}
 nav ul a:hover{color:var(--ink)}
-.hero{background:#4A0E1C;color:#f6ede4}
+.hero{background:#1a0b0e}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero .copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,30em);gap:24px 48px;align-items:end;padding-block:clamp(36px,5vw,72px) clamp(28px,3.5vw,48px)}
 .hero h1{font-size:clamp(44px,7vw,96px);margin:0}
 .hero p{max-width:30em;margin:0 0 20px;font-size:17px;color:#e8d9cc}
-.hero .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;grid-template-rows:minmax(0,1fr);overflow:hidden;height:clamp(400px,calc(100svh - 400px),640px)}
-.hero .pics img{object-position:50% 88%}
+.hero .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;grid-template-rows:minmax(0,1fr);overflow:hidden;aspect-ratio:12/5;max-height:calc(100svh - 64px);margin-inline:auto;width:min(100%,calc((100svh - 64px)*2.4))}
+.hero .pics img{object-position:50% 50%}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:1px solid currentColor;background:transparent;color:inherit;font:400 14px Jost,sans-serif;letter-spacing:.08em;text-decoration:none;cursor:pointer}
 .btn.solid{background:var(--wine);border-color:var(--wine);color:var(--bg)}
 .btn:hover{opacity:.85}
@@ -78,24 +80,81 @@ section{padding-block:clamp(48px,7vw,104px)}
 .info dd{margin:0}
 .note{font-size:13px;color:var(--muted);border-left:2px solid var(--gold);padding-left:12px;margin-top:22px}
 .toast{margin-top:14px;font-size:14px;color:var(--wine)}
+.soon{margin:14px 0 0;font-size:15px;color:var(--wine)}
 .next{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:28px;padding-top:16px;font-size:14px}
 .next a{text-decoration:none;color:var(--muted)}
 footer{background:#2a0810;color:#e8d9cc;padding-block:56px 40px;font-size:14px}
 footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
 footer .mark{color:#e7c7a0}
 footer p{margin:6px 0 0;color:#bfa99c;max-width:40em}
-@media(max-width:900px){.hero .copy{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#product,.story{grid-template-columns:minmax(0,1fr)}.info{position:static}}
-@media(max-width:600px){nav ul{display:none}.hero .copy{grid-template-columns:minmax(0,1fr)}.hero .pics{height:auto;min-height:0;aspect-ratio:4/5}.hero .pics{grid-template-columns:minmax(0,1fr)}.hero .pics img:not(:first-child){display:none}.steps{grid-template-columns:minmax(0,1fr)}.edit div:nth-child(n){grid-column:span 12}.edit div:nth-child(n+2){display:none}}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gal figure{cursor:zoom-in}
+.gal button{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.gal button:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.count{display:none}
+.lb,.inq{border:0;padding:0;background:transparent;max-width:none;max-height:none}
+.lb::backdrop{background:rgba(18,5,8,.94)}
+.lb{width:100vw;height:100svh;margin:0;color:#f6ede4}
+.lb .stage{position:absolute;inset:56px 0 64px;display:flex;align-items:center;justify-content:center;padding-inline:max(5vw,16px)}
+.lb img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.lb .x,.lb .pv,.lb .nx{position:absolute;min-width:48px;min-height:48px;border:1px solid rgba(246,237,228,.4);background:rgba(18,5,8,.6);color:#f6ede4;font:300 15px Jost,sans-serif;cursor:pointer;padding:0 16px}
+.lb .x{top:max(8px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+.lb .pv{bottom:max(8px,env(safe-area-inset-bottom,0px));left:max(16px,env(safe-area-inset-left,0px))}
+.lb .nx{bottom:max(8px,env(safe-area-inset-bottom,0px));right:max(16px,env(safe-area-inset-right,0px))}
+.lb .cap{position:absolute;bottom:max(20px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:14px;pointer-events:none}
+.inq::backdrop{background:rgba(18,5,8,.6)}
+.inq{width:min(560px,100vw);max-height:100svh;margin:auto;background:var(--bg);color:var(--ink);overflow:auto}
+.inq form{padding:28px max(5vw,20px) calc(28px + env(safe-area-inset-bottom,0px))}
+.inq h2{font-size:32px;margin:0 0 6px}
+.inq .sub{margin:0 0 20px;color:var(--muted);font-size:15px}
+.inq label{display:block;font-size:14px;color:var(--muted);margin:14px 0 6px}
+.inq input,.inq select,.inq textarea{width:100%;font:400 16px Jost,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:12px 14px;border-radius:0}
+.inq input:focus,.inq select:focus,.inq textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+.inq textarea{min-height:96px;resize:vertical}
+.inq .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.inq .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.inq .acts .btn{flex:1 1 180px}
+.inq .fine{font-size:13px;color:var(--muted);margin:14px 0 0}
+.hp{position:absolute;left:-9999px}
+.close{position:absolute;top:10px;right:10px;min-width:44px;min-height:44px;border:0;background:transparent;color:var(--muted);font:300 26px Jost,sans-serif;cursor:pointer}
+.buybar{display:none}
+#thanks{text-align:center;padding-block:clamp(72px,12vw,160px)}
+#thanks h1{font-size:clamp(40px,6vw,72px);margin:0 0 16px}
+#thanks p{max-width:32em;margin:0 auto 28px;color:var(--muted);font-size:17px}
+@media(max-width:900px){.hero .copy{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#product,.story{grid-template-columns:minmax(0,1fr)}.info{position:static}
+ #product{padding-top:16px;padding-bottom:120px}
+ .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px);scrollbar-width:none}
+ .gal::-webkit-scrollbar{display:none}
+ .gal figure{flex:0 0 88%;scroll-snap-align:start}
+ .count{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 0}
+ .count span{display:flex;gap:6px}
+ .count i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+ .count i.on{background:var(--wine)}
+ .back{margin:22px 0 14px}
+ .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;gap:12px;align-items:center;justify-content:space-between;background:var(--bg);border-top:1px solid var(--line);padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px))}
+ .buybar b{font-weight:400;font-size:14px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .buybar .btn{flex:none;padding:0 20px}
+ .info>.btn.solid{display:none}
+}
+@media(max-width:600px){nav ul li:not(:first-child){display:none}nav ul a{color:var(--ink)}
+ .hero .copy{padding-block:28px 24px;gap:14px}.hero h1{font-size:42px}.hero p{font-size:16px;margin-bottom:16px}
+ .hero .pics{aspect-ratio:4/5;width:100%;max-height:none;grid-template-columns:minmax(0,1fr)}.hero .pics img:not(:first-child){display:none}
+ .steps{grid-template-columns:minmax(0,1fr)}.edit div:nth-child(n){grid-column:span 12}.edit div:nth-child(n+2){display:none}
+ .head{margin-bottom:24px}.card h3{font-size:14px}
+ .inq .two{grid-template-columns:minmax(0,1fr)}
+ .inq{width:100vw;margin:auto 0 0}
+ footer .row{flex-direction:column;align-items:start}
+}
 @media(prefers-reduced-motion:reduce){.card .ph img{transition:none}}
 </style>
 
 </head>
 <body>
-<nav><div class="wrap"><a class="mark" href="#">JAY ADONI</a><ul><li><a href="#collection">The Collection</a></li><li><a href="#edit">The Edit</a></li><li><a href="#atelier">Private Viewing</a></li></ul></div></nav>
+<nav><div class="wrap"><a class="mark" href="#" aria-label="Jay Adoni, collection home">JAY ADONI</a><ul><li><a href="#collection">The Collection</a></li><li><a href="#edit">The Edit</a></li><li><a href="#atelier">Private Viewing</a></li></ul></div></nav>
 
 <main id="home">
 <header class="hero">
-  <div class="copy wrap"><h1 class="serif">The Private<br>Collection</h1><div><p>Twelve pairs, selected by Jay Adoni in New York. Suede, pony hair, python print and burnished metal, each one offered by private inquiry.</p><a class="btn" href="#collection">View the collection</a></div></div>
+  <h1 class="vh">The Private Collection by Jay Adoni</h1>
   <div class="pics"><img src="img/plum-suede-model.webp" alt="Model in plum suede boots in a sunlit gallery"><img src="img/bronze-metallic-model.webp" alt="Model in bronze metallic boots in an evening lounge"><img src="img/python-model.webp" alt="Model in python print boots on a marble staircase"></div>
 </header>
 
@@ -120,11 +179,36 @@ footer p{margin:6px 0 0;color:#bfa99c;max-width:40em}
 
 <section id="product" class="wrap" hidden></section>
 
-<footer><div class="wrap row"><div><span class="mark">JAY ADONI</span><p>Campaign and studio images are styled photographs of the actual pairs. Every product page also shows the pair as photographed in person.</p></div><p>New York</p></div></footer>
+<section id="thanks" class="wrap" hidden><h1 class="serif">Thank you</h1><p>Your inquiry has reached us. We will reply by email with size, condition and price for the pair you chose.</p><a class="btn solid" href="#collection">Back to the collection</a></section>
+
+<div class="buybar" id="buybar" hidden><b id="bbname"></b><button class="btn solid" type="button" data-inq>Inquire</button></div>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer"><div class="stage"><img id="lbimg" alt=""></div><button class="x" type="button" id="lbx" aria-label="Close photo viewer">Close</button><button class="pv" type="button" id="lbp" aria-label="Previous photo">Prev</button><div class="cap" id="lbcap"></div><button class="nx" type="button" id="lbn" aria-label="Next photo">Next</button></dialog>
+
+<dialog class="inq" id="inq" aria-labelledby="inqh">
+ <form method="POST" id="inqform">
+  <button class="close" type="button" id="inqx" aria-label="Close inquiry form">&times;</button>
+  <h2 class="serif" id="inqh">Private inquiry</h2>
+  <p class="sub" id="inqsub"></p>
+  <input type="hidden" name="Pair" id="f-pair">
+  <input type="hidden" name="_subject" id="f-subject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="https://jayadoni.com/shop/#thanks">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label for="f-name">Full name</label><input id="f-name" name="Name" required autocomplete="name">
+  <div class="two"><div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+  <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="Phone" type="tel" autocomplete="tel"></div></div>
+  <label for="f-size">Your US shoe size</label><select id="f-size" name="Size"><option>Not sure yet</option></select>
+  <label for="f-msg">Message (optional)</label><textarea id="f-msg" name="Message" placeholder="Anything we should know, such as fit or delivery"></textarea>
+  <div class="acts"><button class="btn solid" type="submit">Send inquiry</button><button class="btn" type="button" id="inqc">Cancel</button></div>
+  <p class="fine">We reply by email with size, condition and price for this exact pair. Your details are used only to answer you.</p>
+ </form>
+</dialog>
+
+<footer><div class="wrap row"><div><span class="mark">JAY ADONI</span><p>Campaign and studio images are styled photographs of the actual pairs. Every product page also shows the pair as photographed in person.</p></div><p>New York<br><a href="#collection">The Collection</a></p></div></footer>
 
 <script>
 {
-const INQUIRY_EMAIL = ""; /* set when the shop inbox is ready */
 const P = [
  ["plum-suede","The Plum Suede Boot","Plum suede","Pointed toe, inside zip","Stacked Cuban heel","A pointed ankle boot in deep plum suede with a stacked Cuban heel. Quiet colour, sharp line."],
  ["python","The Python Print Boot","Grey and cream python print","Pointed toe, side zip","Block heel","Bold python print in stone grey and cream on a slim pointed last."],
@@ -140,37 +224,65 @@ const P = [
  ["silver-pump","The Silver Pump","Brushed silver metallic leather","Pointed toe, low cut vamp","Slim heel","A pointed pump in brushed silver, for the evening and everything after."]
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const grid = document.getElementById("grid");
-grid.innerHTML = P.map(p => `<a class="card" href="#${p[0]}"><div class="ph"><img loading="lazy" src="img/${p[0]}-studio.webp" alt="${esc(p[1])}, studio photograph"><img loading="lazy" src="img/${p[0]}-model.webp" alt="${esc(p[1])}, worn"></div><h3>${esc(p[1])}</h3><span>Price on request</span></a>`).join("");
+const $ = id => document.getElementById(id);
+$("grid").innerHTML = P.map(p => `<a class="card" id="c-${p[0]}" href="#${p[0]}"><div class="ph"><img loading="lazy" src="img/${p[0]}-studio.webp" alt="${esc(p[1])}, studio photograph"><img loading="lazy" src="img/${p[0]}-model.webp" alt="" aria-hidden="true"></div><h3>${esc(p[1])}</h3><span>Price on request</span></a>`).join("");
+$("f-size").insertAdjacentHTML("beforeend", Array.from({length:19},(_,k)=>5+k/2).map(v=>`<option>US ${v}</option>`).join(""));
 
-const home = document.getElementById("home"), prod = document.getElementById("product");
+const home=$("home"), prod=$("product"), thanks=$("thanks"), bar=$("buybar");
+let cur=null, lastId=null, shots=[], si=0;
+const views = el => { home.hidden = el!==home; prod.hidden = el!==prod; thanks.hidden = el!==thanks; bar.hidden = el!==prod; };
+
 function show(){
   const id = location.hash.slice(1), i = P.findIndex(p => p[0] === id);
-  if (i < 0) { prod.hidden = true; home.hidden = false; if (["collection","edit","atelier"].includes(id)) document.getElementById(id)?.scrollIntoView(); return; }
-  const p = P[i], nx = P[(i + 1) % P.length], pv = P[(i + P.length - 1) % P.length];
-  prod.innerHTML = `<div class="gal">
-    <figure><img src="img/${p[0]}-model.webp" alt="${esc(p[1])}, worn"></figure>
-    <figure><img src="img/${p[0]}-studio.webp" alt="${esc(p[1])}, studio photograph"></figure>
-    <figure><img src="img/${p[0]}-real-a.webp" alt="${esc(p[1])}, the actual pair"><figcaption>The actual pair</figcaption></figure>
-    <figure><img src="img/${p[0]}-real-b.webp" alt="${esc(p[1])}, the actual pair, second view"><figcaption>The actual pair</figcaption></figure>
-  </div>
+  if (id === "thanks") { views(thanks); scrollTo(0,0); return; }
+  if (i < 0) {
+    views(home); cur = null;
+    if (lastId && (id === "" || id === "collection")) { const c=$("c-"+lastId); if (c) { c.scrollIntoView({block:"center"}); c.focus({preventScroll:true}); } lastId=null; return; }
+    if (["collection","edit","atelier"].includes(id)) $(id).scrollIntoView(); else if (!id) scrollTo(0,0);
+    return;
+  }
+  const p = cur = P[i], nx = P[(i + 1) % P.length], pv = P[(i + P.length - 1) % P.length];
+  lastId = p[0];
+  shots = [[`img/${p[0]}-model.webp`,"Worn"],[`img/${p[0]}-studio.webp`,"Studio"],[`img/${p[0]}-real-a.webp`,"The actual pair"],[`img/${p[0]}-real-b.webp`,"The actual pair, second view"]];
+  prod.innerHTML = `<div><div class="gal" id="gal">${shots.map((s,k)=>`<figure><button type="button" data-k="${k}" aria-label="Enlarge photo ${k+1} of 4: ${esc(s[1])}"><img src="${s[0]}" alt="${esc(p[1])}, ${esc(s[1].toLowerCase())}"></button>${k>1?'<figcaption>The actual pair</figcaption>':''}</figure>`).join("")}</div>
+    <div class="count"><span id="dots">${shots.map((_,k)=>`<i${k?'':' class="on"'}></i>`).join("")}</span><span>Swipe for more photos</span></div></div>
   <div class="info"><a class="back" href="#collection">Back to the collection</a>
     <h1 class="serif">${esc(p[1])}</h1><p class="price">Price on request</p>
     <p>${esc(p[5])}</p>
     <dl><dt>Material</dt><dd>${esc(p[2])}</dd><dt>Shape</dt><dd>${esc(p[3])}</dd><dt>Heel and sole</dt><dd>${esc(p[4])}</dd><dt>Availability</dt><dd>One pair</dd><dt>Size</dt><dd>Shared on inquiry</dd></dl>
-    <button class="btn solid" id="inq" type="button">Inquire about this pair</button>
-    <div class="toast" id="toast" hidden></div>
+    <button class="btn solid" type="button" data-inq>Inquire about this pair</button>
     <p class="note">Campaign and studio images are styled photographs of this exact pair. The photos marked "The actual pair" show it as it is today.</p>
     <div class="next"><a href="#${pv[0]}">Previous: ${esc(pv[1])}</a><a href="#${nx[0]}">Next: ${esc(nx[1])}</a></div>
   </div>`;
-  home.hidden = true; prod.hidden = false; window.scrollTo(0, 0);
-  document.getElementById("inq").addEventListener("click", () => {
-    const t = document.getElementById("toast");
-    if (INQUIRY_EMAIL) { location.href = `mailto:${INQUIRY_EMAIL}?subject=${encodeURIComponent("Inquiry: " + p[1])}`; t.textContent = "Your mail app should open. You can also write to " + INQUIRY_EMAIL + "."; }
-    else t.textContent = "Private inquiries open shortly. Please check back soon.";
-    t.hidden = false;
-  });
+  $("bbname").textContent = p[1];
+  views(prod); scrollTo(0, 0);
+  const gal=$("gal"), dots=[...$("dots").children];
+  gal.addEventListener("scroll", () => { const k=Math.round(gal.scrollLeft/(gal.firstElementChild.offsetWidth+8)); dots.forEach((d,j)=>d.classList.toggle("on",j===k)); }, {passive:true});
+  gal.addEventListener("click", e => { const b=e.target.closest("button[data-k]"); if (b) openLb(+b.dataset.k); });
 }
+
+const lb=$("lb");
+function paintLb(){ $("lbimg").src=shots[si][0]; $("lbimg").alt=cur?`${cur[1]}, ${shots[si][1].toLowerCase()}`:""; $("lbcap").textContent=`${si+1} of ${shots.length}  ·  ${shots[si][1]}`; }
+function openLb(k){ si=k; paintLb(); try{lb.showModal()}catch(e){lb.setAttribute("open","")} }
+$("lbx").onclick=()=>lb.close();
+$("lbp").onclick=()=>{si=(si+shots.length-1)%shots.length;paintLb()};
+$("lbn").onclick=()=>{si=(si+1)%shots.length;paintLb()};
+lb.addEventListener("click",e=>{ if(e.target===lb||e.target.classList.contains("stage")) lb.close(); });
+lb.addEventListener("keydown",e=>{ if(e.key==="ArrowLeft") $("lbp").click(); if(e.key==="ArrowRight") $("lbn").click(); });
+let tx=null; lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
+lb.addEventListener("touchend",e=>{ if(tx===null) return; const d=e.changedTouches[0].clientX-tx; if(Math.abs(d)>50) (d<0?$("lbn"):$("lbp")).click(); tx=null; });
+
+const inq=$("inq");
+const INQ_TO = ""; /* inquiry inbox, set once confirmed */
+if (INQ_TO) $("inqform").action = "https://formsubmit.co/" + INQ_TO;
+function note(){ let t=document.querySelector(".info .soon"); if(!t){ t=document.createElement("p"); t.className="soon"; t.setAttribute("role","status"); document.querySelector(".info [data-inq]").after(t);} t.textContent="Private inquiries open shortly. Please check back soon."; t.scrollIntoView({block:"center",behavior:"smooth"}); }
+document.addEventListener("click", e => { if (e.target.closest("[data-inq]") && cur && !INQ_TO) { note(); return; } if (e.target.closest("[data-inq]") && cur) {
+  $("inqsub").textContent = cur[1]; $("f-pair").value = cur[1]; $("f-subject").value = "Shop inquiry: " + cur[1];
+  try{inq.showModal()}catch(err){inq.setAttribute("open","")} setTimeout(()=>$("f-name").focus(),50);
+}});
+$("inqx").onclick=$("inqc").onclick=()=>inq.close();
+inq.addEventListener("click",e=>{ if(e.target===inq) inq.close(); });
+
 addEventListener("hashchange", show); show();
 }
 </script>
