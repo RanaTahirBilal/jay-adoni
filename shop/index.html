@@ -6,191 +6,168 @@
 <title>The Private Collection: Jay Adoni Shoes</title>
 <meta name="description" content="Twelve pairs of boots, loafers, clogs and pumps selected by Jay Adoni in New York. Suede, pony hair, python print and metallic leather, by private inquiry.">
 <link rel="canonical" href="https://jayadoni.com/shop/">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="The Private Collection: Jay Adoni Shoes">
-<meta property="og:image" content="https://jayadoni.com/shop/img/plum-suede-model.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-/* VOICE occasion, hushed luxury
-   IDEA a maison lookbook: campaign image first, then the pairs laid out like a printed catalogue
-   PICTURE full bleed campaign photograph, then a grid of studio stills that turn into the worn look on hover
-   COLOUR ivory paper, bordeaux ink, antique gold rule; night is bordeaux black
-   TYPE Bodoni Moda display + Jost text
-   LAYOUT laptop: hero image full width with wordmark in its quiet corner, grid of four; phone: hero, wordmark, grid of two */
-:root{color-scheme:light dark;--bg:light-dark(#f7f3ee,#160a0d);--paper:light-dark(#efe8df,#21100f);--ink:light-dark(#2a0b12,#f3e9e2);--muted:light-dark(#6d5458,#c4b0a8);--wine:light-dark(#4A0E1C,#E6CF9A);--gold:light-dark(#9c7a43,#B8975A);--line:light-dark(#d9cdbf,#3a2522)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;margin:0}
-a{color:inherit}
-img{display:block;width:100%;height:100%;object-fit:cover}
-.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.serif{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.05}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.mark{font-family:"Bodoni Moda",serif;font-size:22px;letter-spacing:.22em;text-decoration:none;color:var(--wine);white-space:nowrap}
-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px}
-nav ul a{text-decoration:none;color:var(--muted)}
-nav ul a:hover{color:var(--ink)}
-.hero{background:#1a0b0e}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hero .copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,30em);gap:24px 48px;align-items:end;padding-block:clamp(36px,5vw,72px) clamp(28px,3.5vw,48px)}
-.hero h1{font-size:clamp(44px,7vw,96px);margin:0}
-.hero p{max-width:30em;margin:0 0 20px;font-size:17px;color:#e8d9cc}
-.hero .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;grid-template-rows:minmax(0,1fr);overflow:hidden;aspect-ratio:12/5;max-height:calc(100svh - 64px);margin-inline:auto;width:min(100%,calc((100svh - 64px)*2.4))}
-.hero .pics img{object-position:50% 50%}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:1px solid currentColor;background:transparent;color:inherit;font:400 14px Jost,sans-serif;letter-spacing:.08em;text-decoration:none;cursor:pointer}
-.btn.solid{background:var(--wine);border-color:var(--wine);color:var(--bg)}
-.btn:hover{opacity:.85}
-.btn:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-section{padding-block:clamp(48px,7vw,104px)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:20px}
-.head h2{font-size:clamp(34px,4.4vw,52px);margin:0}
-.head p{margin:0;max-width:30em;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px) clamp(12px,1.6vw,22px)}
-.card{text-decoration:none;display:block}
-.card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--paper)}
-.card .ph img{position:absolute;inset:0;transition:opacity .5s ease}
-.card .ph img+img{opacity:0}
-.card:hover .ph img+img,.card:focus-visible .ph img+img{opacity:1}
-.card h3{font:400 15px/1.35 Jost,sans-serif;margin:14px 0 2px}
-.card span{font-size:13px;color:var(--muted)}
-.edit{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px;background:var(--bg)}
-.edit div{aspect-ratio:4/5;overflow:hidden}
-.edit div:nth-child(1){grid-column:span 5}.edit div:nth-child(2){grid-column:span 4}.edit div:nth-child(3){grid-column:span 3}
-.story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center}
-.story .ph{aspect-ratio:4/5;overflow:hidden}
-.story h2{font-size:clamp(34px,4.4vw,52px);margin:0 0 20px}
-.story p{max-width:36em;font-size:17px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
-.steps b{display:block;font-family:"Bodoni Moda",serif;font-weight:400;font-size:22px;color:var(--wine);margin-bottom:6px}
-.steps p{font-size:15px;margin:0;color:var(--muted)}
-#product{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:start}
-.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.gal figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--paper);position:relative}
-.gal figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);font-size:12px;padding:3px 8px}
-.info{position:sticky;top:calc(84px + env(safe-area-inset-top,0px))}
-.back{font-size:14px;color:var(--muted);text-decoration:none;display:inline-block;margin-bottom:24px}
-.info h1{font-size:clamp(36px,4.2vw,56px);margin:0 0 10px}
-.info .price{font-size:15px;color:var(--gold);letter-spacing:.06em;margin:0 0 22px}
-.info dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 20px;border-top:1px solid var(--line);padding-top:18px;margin:24px 0;font-size:15px}
-.info dt{color:var(--muted)}
-.info dd{margin:0}
-.note{font-size:13px;color:var(--muted);border-left:2px solid var(--gold);padding-left:12px;margin-top:22px}
-.toast{margin-top:14px;font-size:14px;color:var(--wine)}
-.soon{margin:14px 0 0;font-size:15px;color:var(--wine)}
-.next{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:28px;padding-top:16px;font-size:14px}
-.next a{text-decoration:none;color:var(--muted)}
-footer{background:#2a0810;color:#e8d9cc;padding-block:56px 40px;font-size:14px}
-footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
-footer .mark{color:#e7c7a0}
-footer p{margin:6px 0 0;color:#bfa99c;max-width:40em}
-.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.gal figure{cursor:zoom-in}
-.gal button{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
-.gal button:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
-.count{display:none}
-.lb,.inq{border:0;padding:0;background:transparent;max-width:none;max-height:none}
-.lb::backdrop{background:rgba(18,5,8,.94)}
-.lb{width:100vw;height:100svh;margin:0;color:#f6ede4}
-.lb .stage{position:absolute;inset:56px 0 64px;display:flex;align-items:center;justify-content:center;padding-inline:max(5vw,16px)}
-.lb img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
-.lb .x,.lb .pv,.lb .nx{position:absolute;min-width:48px;min-height:48px;border:1px solid rgba(246,237,228,.4);background:rgba(18,5,8,.6);color:#f6ede4;font:300 15px Jost,sans-serif;cursor:pointer;padding:0 16px}
-.lb .x{top:max(8px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
-.lb .pv{bottom:max(8px,env(safe-area-inset-bottom,0px));left:max(16px,env(safe-area-inset-left,0px))}
-.lb .nx{bottom:max(8px,env(safe-area-inset-bottom,0px));right:max(16px,env(safe-area-inset-right,0px))}
-.lb .cap{position:absolute;bottom:max(20px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:14px;pointer-events:none}
-.inq::backdrop{background:rgba(18,5,8,.6)}
-.inq{width:min(560px,100vw);max-height:100svh;margin:auto;background:var(--bg);color:var(--ink);overflow:auto}
-.inq form{padding:28px max(5vw,20px) calc(28px + env(safe-area-inset-bottom,0px))}
-.inq h2{font-size:32px;margin:0 0 6px}
-.inq .sub{margin:0 0 20px;color:var(--muted);font-size:15px}
-.inq label{display:block;font-size:14px;color:var(--muted);margin:14px 0 6px}
-.inq input,.inq select,.inq textarea{width:100%;font:400 16px Jost,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:12px 14px;border-radius:0}
-.inq input:focus,.inq select:focus,.inq textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
-.inq textarea{min-height:96px;resize:vertical}
-.inq .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
-.inq .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.inq .acts .btn{flex:1 1 180px}
-.inq .fine{font-size:13px;color:var(--muted);margin:14px 0 0}
-.hp{position:absolute;left:-9999px}
-.close{position:absolute;top:10px;right:10px;min-width:44px;min-height:44px;border:0;background:transparent;color:var(--muted);font:300 26px Jost,sans-serif;cursor:pointer}
-.buybar{display:none}
-#thanks{text-align:center;padding-block:clamp(72px,12vw,160px)}
-#thanks h1{font-size:clamp(40px,6vw,72px);margin:0 0 16px}
-#thanks p{max-width:32em;margin:0 auto 28px;color:var(--muted);font-size:17px}
-@media(max-width:900px){.hero .copy{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#product,.story{grid-template-columns:minmax(0,1fr)}.info{position:static}
- #product{padding-top:16px;padding-bottom:120px}
- .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px);scrollbar-width:none}
- .gal::-webkit-scrollbar{display:none}
- .gal figure{flex:0 0 88%;scroll-snap-align:start}
- .count{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 0}
- .count span{display:flex;gap:6px}
- .count i{width:7px;height:7px;border-radius:50%;background:var(--line)}
- .count i.on{background:var(--wine)}
- .back{margin:22px 0 14px}
- .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;gap:12px;align-items:center;justify-content:space-between;background:var(--bg);border-top:1px solid var(--line);padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px))}
- .buybar b{font-weight:400;font-size:14px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
- .buybar .btn{flex:none;padding:0 20px}
- .info>.btn.solid{display:none}
-}
-@media(max-width:600px){nav ul li:not(:first-child){display:none}nav ul a{color:var(--ink)}
- .hero .copy{padding-block:28px 24px;gap:14px}.hero h1{font-size:42px}.hero p{font-size:16px;margin-bottom:16px}
- .hero .pics{aspect-ratio:4/5;width:100%;max-height:none;grid-template-columns:minmax(0,1fr)}.hero .pics img:not(:first-child){display:none}
- .steps{grid-template-columns:minmax(0,1fr)}.edit div:nth-child(n){grid-column:span 12}.edit div:nth-child(n+2){display:none}
- .head{margin-bottom:24px}.card h3{font-size:14px}
- .inq .two{grid-template-columns:minmax(0,1fr)}
- .inq{width:100vw;margin:auto 0 0}
- footer .row{flex-direction:column;align-items:start}
-}
-@media(prefers-reduced-motion:reduce){.card .ph img{transition:none}}
-</style>
-
+<meta property="og:type" content="website"><meta property="og:title" content="The Private Collection: Jay Adoni Shoes"><meta property="og:description" content="Twelve pairs of boots, loafers, clogs and pumps selected by Jay Adoni in New York. Suede, pony hair, python print and metallic leather, by private inquiry."><meta property="og:url" content="https://jayadoni.com/shop/"><meta property="og:image" content="https://jayadoni.com/shop/img/plum-suede-model.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F8F5EF">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shop/assets/shop.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The Private Collection", "url": "https://jayadoni.com/shop/", "description": "Twelve pairs selected by Jay Adoni in New York, offered by private inquiry.", "hasPart": [{"@type": "Product", "name": "The Viola", "url": "https://jayadoni.com/shop/the-viola/"}, {"@type": "Product", "name": "The Serpentine", "url": "https://jayadoni.com/shop/the-serpentine/"}, {"@type": "Product", "name": "The Wild Muse", "url": "https://jayadoni.com/shop/the-wild-muse/"}, {"@type": "Product", "name": "The Obsidian", "url": "https://jayadoni.com/shop/the-obsidian/"}, {"@type": "Product", "name": "The Aurelia", "url": "https://jayadoni.com/shop/the-aurelia/"}, {"@type": "Product", "name": "The Monochrome", "url": "https://jayadoni.com/shop/the-monochrome/"}, {"@type": "Product", "name": "The Savanna", "url": "https://jayadoni.com/shop/the-savanna/"}, {"@type": "Product", "name": "The Rebel", "url": "https://jayadoni.com/shop/the-rebel/"}, {"@type": "Product", "name": "The Rivet", "url": "https://jayadoni.com/shop/the-rivet/"}, {"@type": "Product", "name": "The Dune", "url": "https://jayadoni.com/shop/the-dune/"}, {"@type": "Product", "name": "The Duet", "url": "https://jayadoni.com/shop/the-duet/"}, {"@type": "Product", "name": "The Argent", "url": "https://jayadoni.com/shop/the-argent/"}]}</script>
 </head>
 <body>
-<nav><div class="wrap"><a class="mark" href="#" aria-label="Jay Adoni, collection home">JAY ADONI</a><ul><li><a href="#collection">The Collection</a></li><li><a href="#edit">The Edit</a></li><li><a href="#atelier">Private Viewing</a></li></ul></div></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+ <a class="mark" href="/shop/" aria-label="Jay Adoni, The Private Collection">JAY ADONI</a>
+ <nav aria-label="Main"><ul>
+  <li><a href="/shop/#collection">The Collection</a></li>
+  <li class="hm"><a href="/shop/#edits">The Edits</a></li>
+  <li class="hm"><a href="/shop/#private">Private Viewing</a></li>
+  <li><a href="/shop/#saved" class="savedlink">Saved <span class="sc" data-saved-count>0</span></a></li>
+ </ul></nav>
+</div></header>
+<main id="main">
+<h1 class="vh">The Private Collection by Jay Adoni</h1>
+<section class="hero" aria-label="Campaign"><div class="pics"><img src="/shop/img/plum-suede-model.webp" width="960" height="1200" alt="The Viola worn, campaign photograph" fetchpriority="high"><img src="/shop/img/bronze-metallic-model.webp" width="960" height="1200" alt="The Aurelia worn, campaign photograph" fetchpriority="high"><img src="/shop/img/python-model.webp" width="960" height="1200" alt="The Serpentine worn, campaign photograph" fetchpriority="high"></div></section>
 
-<main id="home">
-<header class="hero">
-  <h1 class="vh">The Private Collection by Jay Adoni</h1>
-  <div class="pics"><img src="img/plum-suede-model.webp" alt="Model in plum suede boots in a sunlit gallery"><img src="img/bronze-metallic-model.webp" alt="Model in bronze metallic boots in an evening lounge"><img src="img/python-model.webp" alt="Model in python print boots on a marble staircase"></div>
-</header>
-
-<section id="collection" class="wrap">
-  <div class="head"><h2 class="serif">The Collection</h2><p>Open any pair to see it worn and as it is today. Each piece is limited to the pair shown.</p></div>
-  <div class="grid" id="grid"></div>
+<section class="wrap band" id="collection" aria-labelledby="colh">
+ <div class="head"><h2 class="serif" id="colh">The Collection</h2><p>Twelve pairs selected by Jay Adoni in New York. Each one is shown as the piece and as the look, so you can see it on its own and worn.</p></div>
+ <div class="chips" role="group" aria-label="Filter the collection"><button class="chip on" type="button" data-f="all" aria-pressed="true">All pieces</button><button class="chip" type="button" data-f="cat:Boots" aria-pressed="false">Boots</button><button class="chip" type="button" data-f="cat:Pumps" aria-pressed="false">Pumps</button><button class="chip" type="button" data-f="cat:Loafers" aria-pressed="false">Loafers</button><button class="chip" type="button" data-f="cat:Clogs" aria-pressed="false">Clogs</button><button class="chip" type="button" data-f="edit:after-dark" aria-pressed="false">After Dark</button><button class="chip" type="button" data-f="edit:rebellion" aria-pressed="false">The Art of Rebellion</button><button class="chip" type="button" data-f="edit:untamed" aria-pressed="false">Untamed Elegance</button><button class="chip" type="button" data-f="edit:quiet" aria-pressed="false">Quiet Statements</button></div>
+ <p class="count" id="count" aria-live="polite"></p>
+ <div class="grid" id="grid"><article class="card" data-cat="Boots" data-edits="quiet" data-slug="the-viola" id="c-the-viola">
+ <a class="pair" href="/shop/the-viola/" aria-label="The Viola, Plum suede ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/plum-suede-studio.webp" width="960" height="1200" alt="The Viola, Plum suede ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/plum-suede-model.webp" width="960" height="1200" alt="The Viola worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-viola/">The Viola</a></h3><p>Plum suede ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-viola" aria-pressed="false" aria-label="Save The Viola"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="untamed" data-slug="the-serpentine" id="c-the-serpentine">
+ <a class="pair" href="/shop/the-serpentine/" aria-label="The Serpentine, Python print ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/python-studio.webp" width="960" height="1200" alt="The Serpentine, Python print ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/python-model.webp" width="960" height="1200" alt="The Serpentine worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-serpentine/">The Serpentine</a></h3><p>Python print ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-serpentine" aria-pressed="false" aria-label="Save The Serpentine"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="untamed" data-slug="the-wild-muse" id="c-the-wild-muse">
+ <a class="pair" href="/shop/the-wild-muse/" aria-label="The Wild Muse, Dark leopard pony hair ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/leopard-pony-studio.webp" width="960" height="1200" alt="The Wild Muse, Dark leopard pony hair ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/leopard-pony-model.webp" width="960" height="1200" alt="The Wild Muse worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-wild-muse/">The Wild Muse</a></h3><p>Dark leopard pony hair ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-wild-muse" aria-pressed="false" aria-label="Save The Wild Muse"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="quiet after-dark" data-slug="the-obsidian" id="c-the-obsidian">
+ <a class="pair" href="/shop/the-obsidian/" aria-label="The Obsidian, Black grained leather ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/black-leather-studio.webp" width="960" height="1200" alt="The Obsidian, Black grained leather ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/black-leather-model.webp" width="960" height="1200" alt="The Obsidian worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-obsidian/">The Obsidian</a></h3><p>Black grained leather ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-obsidian" aria-pressed="false" aria-label="Save The Obsidian"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="after-dark" data-slug="the-aurelia" id="c-the-aurelia">
+ <a class="pair" href="/shop/the-aurelia/" aria-label="The Aurelia, Bronze metallic ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/bronze-metallic-studio.webp" width="960" height="1200" alt="The Aurelia, Bronze metallic ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/bronze-metallic-model.webp" width="960" height="1200" alt="The Aurelia worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-aurelia/">The Aurelia</a></h3><p>Bronze metallic ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-aurelia" aria-pressed="false" aria-label="Save The Aurelia"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="rebellion untamed" data-slug="the-monochrome" id="c-the-monochrome">
+ <a class="pair" href="/shop/the-monochrome/" aria-label="The Monochrome, Black and white snake print ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/western-bw-studio.webp" width="960" height="1200" alt="The Monochrome, Black and white snake print ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/western-bw-model.webp" width="960" height="1200" alt="The Monochrome worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-monochrome/">The Monochrome</a></h3><p>Black and white snake print ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-monochrome" aria-pressed="false" aria-label="Save The Monochrome"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="untamed" data-slug="the-savanna" id="c-the-savanna">
+ <a class="pair" href="/shop/the-savanna/" aria-label="The Savanna, Camel leopard pony hair ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/camel-leopard-studio.webp" width="960" height="1200" alt="The Savanna, Camel leopard pony hair ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/camel-leopard-model.webp" width="960" height="1200" alt="The Savanna worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-savanna/">The Savanna</a></h3><p>Camel leopard pony hair ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-savanna" aria-pressed="false" aria-label="Save The Savanna"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="rebellion" data-slug="the-rebel" id="c-the-rebel">
+ <a class="pair" href="/shop/the-rebel/" aria-label="The Rebel, Black leather lace up boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/combat-studio.webp" width="960" height="1200" alt="The Rebel, Black leather lace up boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/combat-model.webp" width="960" height="1200" alt="The Rebel worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-rebel/">The Rebel</a></h3><p>Black leather lace up boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-rebel" aria-pressed="false" aria-label="Save The Rebel"><span>Save</span></button></div>
+</article><article class="card" data-cat="Clogs" data-edits="rebellion quiet" data-slug="the-rivet" id="c-the-rivet">
+ <a class="pair" href="/shop/the-rivet/" aria-label="The Rivet, Black suede studded clog">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/studded-clog-studio.webp" width="960" height="1200" alt="The Rivet, Black suede studded clog, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/studded-clog-model.webp" width="960" height="1200" alt="The Rivet worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-rivet/">The Rivet</a></h3><p>Black suede studded clog</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-rivet" aria-pressed="false" aria-label="Save The Rivet"><span>Save</span></button></div>
+</article><article class="card" data-cat="Boots" data-edits="quiet" data-slug="the-dune" id="c-the-dune">
+ <a class="pair" href="/shop/the-dune/" aria-label="The Dune, Taupe slouch leather ankle boot">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/taupe-zip-studio.webp" width="960" height="1200" alt="The Dune, Taupe slouch leather ankle boot, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/taupe-zip-model.webp" width="960" height="1200" alt="The Dune worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-dune/">The Dune</a></h3><p>Taupe slouch leather ankle boot</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-dune" aria-pressed="false" aria-label="Save The Dune"><span>Save</span></button></div>
+</article><article class="card" data-cat="Loafers" data-edits="after-dark" data-slug="the-duet" id="c-the-duet">
+ <a class="pair" href="/shop/the-duet/" aria-label="The Duet, Silver and gold metallic loafer">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/metallic-loafers-studio.webp" width="960" height="1200" alt="The Duet, Silver and gold metallic loafer, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/metallic-loafers-model.webp" width="960" height="1200" alt="The Duet worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-duet/">The Duet</a></h3><p>Silver and gold metallic loafer</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-duet" aria-pressed="false" aria-label="Save The Duet"><span>Save</span></button></div>
+</article><article class="card" data-cat="Pumps" data-edits="after-dark" data-slug="the-argent" id="c-the-argent">
+ <a class="pair" href="/shop/the-argent/" aria-label="The Argent, Silver metallic pointed pump">
+  <figure class="ph"><span class="tag">The Piece</span><img src="/shop/img/silver-pump-studio.webp" width="960" height="1200" alt="The Argent, Silver metallic pointed pump, studio photograph" loading="lazy" decoding="async"></figure>
+  <figure class="ph"><span class="tag">The Look</span><img src="/shop/img/silver-pump-model.webp" width="960" height="1200" alt="The Argent worn by a model" loading="lazy" decoding="async"></figure>
+ </a>
+ <div class="meta"><div><h3><a href="/shop/the-argent/">The Argent</a></h3><p>Silver metallic pointed pump</p><p class="por">Price on request</p></div><button class="save" type="button" data-save="the-argent" aria-pressed="false" aria-label="Save The Argent"><span>Save</span></button></div>
+</article></div>
+ <div class="empty" id="empty" hidden><p>No pieces match this filter.</p><button class="btn" type="button" data-f="all">Show all pieces</button></div>
 </section>
 
-<div id="edit" class="edit"><div><img src="img/leopard-pony-model.webp" alt="Leopard pony hair boots on a Paris street at dusk"></div><div><img src="img/western-bw-model.webp" alt="Black and white snake boots on a Manhattan rooftop"></div><div><img src="img/silver-pump-model.webp" alt="Silver pumps on an opera house terrace"></div></div>
+<section class="wrap band" id="saved" aria-labelledby="savh" hidden>
+ <div class="head"><h2 class="serif" id="savh">Saved pieces</h2><p>The pairs you have saved on this device.</p></div>
+ <div class="grid" id="savedgrid"></div>
+ <div class="empty" id="savedempty"><p>You have not saved any pieces yet. Use Save on any pair to keep it here.</p><a class="btn" href="/shop/#collection">Browse the collection</a></div>
+</section>
 
-<section id="atelier" class="wrap">
-  <div class="story">
-    <div class="ph"><img src="img/metallic-loafers-studio.webp" alt="Metallic pointed loafers on red velvet"></div>
-    <div>
-      <h2 class="serif">By private viewing</h2>
-      <p>The collection is offered the way a maison offers its archive: one pair at a time, by conversation. Tell us the pair you love and your size, and we will come back to you with condition, fit and price.</p>
-      <div class="steps"><div><b>Choose</b><p>Select a pair and send an inquiry from its page.</p></div><div><b>Confirm</b><p>We share size, condition and price for that exact pair.</p></div><div><b>Receive</b><p>Delivery or a private fitting in New York, arranged with you.</p></div></div>
-    </div>
+<section class="edits band" id="edits" aria-labelledby="edh"><div class="wrap">
+ <div class="head"><h2 class="serif" id="edh">The Edits</h2><p>Four ways into the collection, by mood rather than by shape.</p></div>
+ <div class="editgrid"><article class="edit" id="edit-after-dark">
+  <a class="editimg" href="/shop/#collection" data-go="edit:after-dark"><img src="/shop/img/silver-pump-model.webp" width="960" height="1200" alt="After Dark: The Argent worn" loading="lazy" decoding="async"></a>
+  <div class="edittext"><h3 class="serif">After Dark</h3><p>Metallic finishes and evening silhouettes.</p>
+   <ul><li><a href="/shop/the-obsidian/">The Obsidian</a><span>Black grained leather ankle boot</span></li><li><a href="/shop/the-aurelia/">The Aurelia</a><span>Bronze metallic ankle boot</span></li><li><a href="/shop/the-duet/">The Duet</a><span>Silver and gold metallic loafer</span></li><li><a href="/shop/the-argent/">The Argent</a><span>Silver metallic pointed pump</span></li></ul>
+   <button class="link" type="button" data-go="edit:after-dark">Shop the edit (4)</button></div>
+ </article><article class="edit" id="edit-rebellion">
+  <a class="editimg" href="/shop/#collection" data-go="edit:rebellion"><img src="/shop/img/combat-model.webp" width="960" height="1200" alt="The Art of Rebellion: The Rebel worn" loading="lazy" decoding="async"></a>
+  <div class="edittext"><h3 class="serif">The Art of Rebellion</h3><p>Bold proportions and unapologetic character.</p>
+   <ul><li><a href="/shop/the-monochrome/">The Monochrome</a><span>Black and white snake print ankle boot</span></li><li><a href="/shop/the-rebel/">The Rebel</a><span>Black leather lace up boot</span></li><li><a href="/shop/the-rivet/">The Rivet</a><span>Black suede studded clog</span></li></ul>
+   <button class="link" type="button" data-go="edit:rebellion">Shop the edit (3)</button></div>
+ </article><article class="edit" id="edit-untamed">
+  <a class="editimg" href="/shop/#collection" data-go="edit:untamed"><img src="/shop/img/leopard-pony-model.webp" width="960" height="1200" alt="Untamed Elegance: The Wild Muse worn" loading="lazy" decoding="async"></a>
+  <div class="edittext"><h3 class="serif">Untamed Elegance</h3><p>Expressive textures and distinctive prints.</p>
+   <ul><li><a href="/shop/the-serpentine/">The Serpentine</a><span>Python print ankle boot</span></li><li><a href="/shop/the-wild-muse/">The Wild Muse</a><span>Dark leopard pony hair ankle boot</span></li><li><a href="/shop/the-monochrome/">The Monochrome</a><span>Black and white snake print ankle boot</span></li><li><a href="/shop/the-savanna/">The Savanna</a><span>Camel leopard pony hair ankle boot</span></li></ul>
+   <button class="link" type="button" data-go="edit:untamed">Shop the edit (4)</button></div>
+ </article><article class="edit" id="edit-quiet">
+  <a class="editimg" href="/shop/#collection" data-go="edit:quiet"><img src="/shop/img/studded-clog-model.webp" width="960" height="1200" alt="Quiet Statements: The Rivet worn" loading="lazy" decoding="async"></a>
+  <div class="edittext"><h3 class="serif">Quiet Statements</h3><p>Refined tones and effortless sophistication.</p>
+   <ul><li><a href="/shop/the-viola/">The Viola</a><span>Plum suede ankle boot</span></li><li><a href="/shop/the-obsidian/">The Obsidian</a><span>Black grained leather ankle boot</span></li><li><a href="/shop/the-rivet/">The Rivet</a><span>Black suede studded clog</span></li><li><a href="/shop/the-dune/">The Dune</a><span>Taupe slouch leather ankle boot</span></li></ul>
+   <button class="link" type="button" data-go="edit:quiet">Shop the edit (4)</button></div>
+ </article></div>
+</div></section>
+
+<section class="wrap band" id="private" aria-labelledby="pvh">
+ <div class="story">
+  <div class="ph"><img src="/shop/img/metallic-loafers-studio.webp" width="960" height="1200" alt="The Duet metallic loafers on red velvet" loading="lazy" decoding="async"></div>
+  <div>
+   <p class="eyebrow">The private appointment</p>
+   <h2 class="serif" id="pvh">An experience entirely yours</h2>
+   <p class="lede">Every pair in the collection is a single piece. Rather than a checkout, there is a conversation: tell us the pair you love and your size, and we come back to you personally.</p>
+   <ol class="steps"><li><b>Choose</b><span>Open any pair and send a private request from its page.</span></li><li><b>Confirm</b><span>We reply with size, condition and price for that exact pair.</span></li><li><b>Arrange</b><span>We agree the next step with you directly.</span></li></ol>
+   <button class="btn solid" type="button" data-inq="appointment">Request a private appointment</button>
   </div>
+ </div>
 </section>
+
+<section class="wrap band" id="thanks" hidden aria-labelledby="thh"><div class="thanks"><h2 class="serif" id="thh">Thank you</h2><p>Your request has reached us. We will reply by email.</p><a class="btn solid" href="/shop/#collection">Back to the collection</a></div></section>
 </main>
-
-<section id="product" class="wrap" hidden></section>
-
-<section id="thanks" class="wrap" hidden><h1 class="serif">Thank you</h1><p>Your inquiry has reached us. We will reply by email with size, condition and price for the pair you chose.</p><a class="btn solid" href="#collection">Back to the collection</a></section>
-
-<div class="buybar" id="buybar" hidden><b id="bbname"></b><button class="btn solid" type="button" data-inq>Inquire</button></div>
-
-<dialog class="lb" id="lb" aria-label="Photo viewer"><div class="stage"><img id="lbimg" alt=""></div><button class="x" type="button" id="lbx" aria-label="Close photo viewer">Close</button><button class="pv" type="button" id="lbp" aria-label="Previous photo">Prev</button><div class="cap" id="lbcap"></div><button class="nx" type="button" id="lbn" aria-label="Next photo">Next</button></dialog>
-
+<footer class="foot"><div class="wrap footin">
+ <div><span class="mark">JAY ADONI</span><p>The Private Collection, New York.</p></div>
+ <ul><li><a href="/shop/#collection">The Collection</a></li><li><a href="/shop/#edits">The Edits</a></li><li><a href="/shop/#private">Private Viewing</a></li><li><a href="/shop/#saved">Saved pieces</a></li></ul>
+ <p class="ai">Studio and campaign images are AI assisted renderings made from photographs of each actual pair. Every product page also shows the actual pair, unretouched, so you can judge it as it is.</p>
+</div></footer>
 <dialog class="inq" id="inq" aria-labelledby="inqh">
- <form method="POST" id="inqform">
-  <button class="close" type="button" id="inqx" aria-label="Close inquiry form">&times;</button>
-  <h2 class="serif" id="inqh">Private inquiry</h2>
+ <form method="POST" id="inqform" novalidate>
+  <button class="close" type="button" data-close aria-label="Close">&times;</button>
+  <p class="eyebrow" id="inqkind">Private inquiry</p>
+  <h2 class="serif" id="inqh">The Private Collection</h2>
   <p class="sub" id="inqsub"></p>
-  <input type="hidden" name="Pair" id="f-pair">
+  <input type="hidden" name="Piece" id="f-piece">
+  <input type="hidden" name="Request" id="f-kind">
   <input type="hidden" name="_subject" id="f-subject">
   <input type="hidden" name="_template" value="table">
   <input type="hidden" name="_next" value="https://jayadoni.com/shop/#thanks">
@@ -199,93 +176,14 @@ footer p{margin:6px 0 0;color:#bfa99c;max-width:40em}
   <div class="two"><div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
   <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="Phone" type="tel" autocomplete="tel"></div></div>
   <label for="f-size">Your US shoe size</label><select id="f-size" name="Size"><option>Not sure yet</option></select>
-  <label for="f-msg">Message (optional)</label><textarea id="f-msg" name="Message" placeholder="Anything we should know, such as fit or delivery"></textarea>
-  <div class="acts"><button class="btn solid" type="submit">Send inquiry</button><button class="btn" type="button" id="inqc">Cancel</button></div>
-  <p class="fine">We reply by email with size, condition and price for this exact pair. Your details are used only to answer you.</p>
+  <label for="f-msg">Message (optional)</label><textarea id="f-msg" name="Message" placeholder="Fit, timing, anything we should know"></textarea>
+  <p class="err" id="inqerr" role="alert" hidden></p>
+  <div class="acts"><button class="btn solid" type="submit" id="inqsend">Send request</button><button class="btn" type="button" data-close>Cancel</button></div>
+  <p class="fine">We reply personally by email with size, condition and price for the pair you chose. Your details are used only to answer you.</p>
  </form>
 </dialog>
+<dialog class="lb" id="lb" aria-label="Photo viewer"><div class="stage"><img id="lbimg" alt=""></div><button class="x" type="button" id="lbx">Close</button><button class="pv" type="button" id="lbp" aria-label="Previous photo">Prev</button><p class="cap" id="lbcap"></p><button class="nx" type="button" id="lbn" aria-label="Next photo">Next</button></dialog>
 
-<footer><div class="wrap row"><div><span class="mark">JAY ADONI</span><p>Campaign and studio images are styled photographs of the actual pairs. Every product page also shows the pair as photographed in person.</p></div><p>New York<br><a href="#collection">The Collection</a></p></div></footer>
-
-<script>
-{
-const P = [
- ["plum-suede","The Plum Suede Boot","Plum suede","Pointed toe, inside zip","Stacked Cuban heel","A pointed ankle boot in deep plum suede with a stacked Cuban heel. Quiet colour, sharp line."],
- ["python","The Python Print Boot","Grey and cream python print","Pointed toe, side zip","Block heel","Bold python print in stone grey and cream on a slim pointed last."],
- ["leopard-pony","The Leopard Pony Hair Boot","Dark leopard print pony hair","Pointed toe, side zip","Block heel","Deep toned leopard in soft pony hair, cut close to the ankle."],
- ["black-leather","The Black Grain Boot","Black grained leather","Pointed toe, inside zip","Block heel","Black leather with a rich natural grain. The boot that goes with everything, made sharper."],
- ["bronze-metallic","The Bronze Metallic Boot","Bronze iridescent metallic","Pointed toe, inside zip","Block heel","Burnished bronze with a fine textured grain that shifts copper in the light."],
- ["western-bw","The Black and White Snake Boot","Black and white snake print","Pointed toe, side zip","Block heel","Graphic black and white snake print with a western attitude."],
- ["camel-leopard","The Camel Leopard Boot","Camel leopard print pony hair","Pointed toe, side zip","Block heel","Classic leopard on a warm camel ground, in plush pony hair."],
- ["combat","The Lace Up Combat Boot","Black grained leather","Lace up, padded collar","Chunky lug sole","A lace up boot in grained black leather with a padded collar and a deep lug sole."],
- ["studded-clog","The Studded Suede Clog","Black suede","Closed toe, open back","Gold studs and buckles","A black suede clog finished with a strap of gold studs and small buckles."],
- ["taupe-zip","The Taupe Slouch Boot","Taupe leather","Almond toe, inside zip","Low heel, chunky sole","Soft taupe leather gathered at the ankle on a sturdy sole."],
- ["metallic-loafers","The Metallic Loafer","Silver and antique gold metallic leather","Pointed toe, V throat","Flat","A pointed slip on in worn silver and antique gold metallic leather."],
- ["silver-pump","The Silver Pump","Brushed silver metallic leather","Pointed toe, low cut vamp","Slim heel","A pointed pump in brushed silver, for the evening and everything after."]
-];
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const $ = id => document.getElementById(id);
-$("grid").innerHTML = P.map(p => `<a class="card" id="c-${p[0]}" href="#${p[0]}"><div class="ph"><img loading="lazy" src="img/${p[0]}-studio.webp" alt="${esc(p[1])}, studio photograph"><img loading="lazy" src="img/${p[0]}-model.webp" alt="" aria-hidden="true"></div><h3>${esc(p[1])}</h3><span>Price on request</span></a>`).join("");
-$("f-size").insertAdjacentHTML("beforeend", Array.from({length:19},(_,k)=>5+k/2).map(v=>`<option>US ${v}</option>`).join(""));
-
-const home=$("home"), prod=$("product"), thanks=$("thanks"), bar=$("buybar");
-let cur=null, lastId=null, shots=[], si=0;
-const views = el => { home.hidden = el!==home; prod.hidden = el!==prod; thanks.hidden = el!==thanks; bar.hidden = el!==prod; };
-
-function show(){
-  const id = location.hash.slice(1), i = P.findIndex(p => p[0] === id);
-  if (id === "thanks") { views(thanks); scrollTo(0,0); return; }
-  if (i < 0) {
-    views(home); cur = null;
-    if (lastId && (id === "" || id === "collection")) { const c=$("c-"+lastId); if (c) { c.scrollIntoView({block:"center"}); c.focus({preventScroll:true}); } lastId=null; return; }
-    if (["collection","edit","atelier"].includes(id)) $(id).scrollIntoView(); else if (!id) scrollTo(0,0);
-    return;
-  }
-  const p = cur = P[i], nx = P[(i + 1) % P.length], pv = P[(i + P.length - 1) % P.length];
-  lastId = p[0];
-  shots = [[`img/${p[0]}-model.webp`,"Worn"],[`img/${p[0]}-studio.webp`,"Studio"],[`img/${p[0]}-real-a.webp`,"The actual pair"],[`img/${p[0]}-real-b.webp`,"The actual pair, second view"]];
-  prod.innerHTML = `<div><div class="gal" id="gal">${shots.map((s,k)=>`<figure><button type="button" data-k="${k}" aria-label="Enlarge photo ${k+1} of 4: ${esc(s[1])}"><img src="${s[0]}" alt="${esc(p[1])}, ${esc(s[1].toLowerCase())}"></button>${k>1?'<figcaption>The actual pair</figcaption>':''}</figure>`).join("")}</div>
-    <div class="count"><span id="dots">${shots.map((_,k)=>`<i${k?'':' class="on"'}></i>`).join("")}</span><span>Swipe for more photos</span></div></div>
-  <div class="info"><a class="back" href="#collection">Back to the collection</a>
-    <h1 class="serif">${esc(p[1])}</h1><p class="price">Price on request</p>
-    <p>${esc(p[5])}</p>
-    <dl><dt>Material</dt><dd>${esc(p[2])}</dd><dt>Shape</dt><dd>${esc(p[3])}</dd><dt>Heel and sole</dt><dd>${esc(p[4])}</dd><dt>Availability</dt><dd>One pair</dd><dt>Size</dt><dd>Shared on inquiry</dd></dl>
-    <button class="btn solid" type="button" data-inq>Inquire about this pair</button>
-    <p class="note">Campaign and studio images are styled photographs of this exact pair. The photos marked "The actual pair" show it as it is today.</p>
-    <div class="next"><a href="#${pv[0]}">Previous: ${esc(pv[1])}</a><a href="#${nx[0]}">Next: ${esc(nx[1])}</a></div>
-  </div>`;
-  $("bbname").textContent = p[1];
-  views(prod); scrollTo(0, 0);
-  const gal=$("gal"), dots=[...$("dots").children];
-  gal.addEventListener("scroll", () => { const k=Math.round(gal.scrollLeft/(gal.firstElementChild.offsetWidth+8)); dots.forEach((d,j)=>d.classList.toggle("on",j===k)); }, {passive:true});
-  gal.addEventListener("click", e => { const b=e.target.closest("button[data-k]"); if (b) openLb(+b.dataset.k); });
-}
-
-const lb=$("lb");
-function paintLb(){ $("lbimg").src=shots[si][0]; $("lbimg").alt=cur?`${cur[1]}, ${shots[si][1].toLowerCase()}`:""; $("lbcap").textContent=`${si+1} of ${shots.length}  ·  ${shots[si][1]}`; }
-function openLb(k){ si=k; paintLb(); try{lb.showModal()}catch(e){lb.setAttribute("open","")} }
-$("lbx").onclick=()=>lb.close();
-$("lbp").onclick=()=>{si=(si+shots.length-1)%shots.length;paintLb()};
-$("lbn").onclick=()=>{si=(si+1)%shots.length;paintLb()};
-lb.addEventListener("click",e=>{ if(e.target===lb||e.target.classList.contains("stage")) lb.close(); });
-lb.addEventListener("keydown",e=>{ if(e.key==="ArrowLeft") $("lbp").click(); if(e.key==="ArrowRight") $("lbn").click(); });
-let tx=null; lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
-lb.addEventListener("touchend",e=>{ if(tx===null) return; const d=e.changedTouches[0].clientX-tx; if(Math.abs(d)>50) (d<0?$("lbn"):$("lbp")).click(); tx=null; });
-
-const inq=$("inq");
-const INQ_TO = ""; /* inquiry inbox, set once confirmed */
-if (INQ_TO) $("inqform").action = "https://formsubmit.co/" + INQ_TO;
-function note(){ let t=document.querySelector(".info .soon"); if(!t){ t=document.createElement("p"); t.className="soon"; t.setAttribute("role","status"); document.querySelector(".info [data-inq]").after(t);} t.textContent="Private inquiries open shortly. Please check back soon."; t.scrollIntoView({block:"center",behavior:"smooth"}); }
-document.addEventListener("click", e => { if (e.target.closest("[data-inq]") && cur && !INQ_TO) { note(); return; } if (e.target.closest("[data-inq]") && cur) {
-  $("inqsub").textContent = cur[1]; $("f-pair").value = cur[1]; $("f-subject").value = "Shop inquiry: " + cur[1];
-  try{inq.showModal()}catch(err){inq.setAttribute("open","")} setTimeout(()=>$("f-name").focus(),50);
-}});
-$("inqx").onclick=$("inqc").onclick=()=>inq.close();
-inq.addEventListener("click",e=>{ if(e.target===inq) inq.close(); });
-
-addEventListener("hashchange", show); show();
-}
-</script>
-
-</body>
-</html>
+<script>window.JA=[{"slug": "the-viola", "name": "The Viola", "sub": "Plum suede ankle boot", "key": "plum-suede", "cat": "Boots"}, {"slug": "the-serpentine", "name": "The Serpentine", "sub": "Python print ankle boot", "key": "python", "cat": "Boots"}, {"slug": "the-wild-muse", "name": "The Wild Muse", "sub": "Dark leopard pony hair ankle boot", "key": "leopard-pony", "cat": "Boots"}, {"slug": "the-obsidian", "name": "The Obsidian", "sub": "Black grained leather ankle boot", "key": "black-leather", "cat": "Boots"}, {"slug": "the-aurelia", "name": "The Aurelia", "sub": "Bronze metallic ankle boot", "key": "bronze-metallic", "cat": "Boots"}, {"slug": "the-monochrome", "name": "The Monochrome", "sub": "Black and white snake print ankle boot", "key": "western-bw", "cat": "Boots"}, {"slug": "the-savanna", "name": "The Savanna", "sub": "Camel leopard pony hair ankle boot", "key": "camel-leopard", "cat": "Boots"}, {"slug": "the-rebel", "name": "The Rebel", "sub": "Black leather lace up boot", "key": "combat", "cat": "Boots"}, {"slug": "the-rivet", "name": "The Rivet", "sub": "Black suede studded clog", "key": "studded-clog", "cat": "Clogs"}, {"slug": "the-dune", "name": "The Dune", "sub": "Taupe slouch leather ankle boot", "key": "taupe-zip", "cat": "Boots"}, {"slug": "the-duet", "name": "The Duet", "sub": "Silver and gold metallic loafer", "key": "metallic-loafers", "cat": "Loafers"}, {"slug": "the-argent", "name": "The Argent", "sub": "Silver metallic pointed pump", "key": "silver-pump", "cat": "Pumps"}];</script>
+<script src="/shop/assets/shop.js?v=4" defer></script>
+</body></html>
